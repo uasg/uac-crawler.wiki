@@ -1,0 +1,1 @@
+The beta version simply validates if all links and email addresses are Unicode compliant. It crawls only 25,000 pages in a site.
