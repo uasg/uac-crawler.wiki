@@ -1,0 +1,1 @@
+When businesses are UA-ready, their systems and services will work with the continuously expanding domain name space. When a company is UA-ready, email addresses in any script from any domain name can be used. When a site is UA-ready, it will allow customers with domain names in new top-level domains to successfully use the site and its forms.
