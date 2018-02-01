@@ -1,4 +1,4 @@
-* Checkout the code from https://github.com/usag/uac-crawler.git
+* Checkout the code from https://github.com/uasg/uac-crawler.git
 * Create a database “uac” on mysql database. If we want to create database with any other name, we can create it. Then we must update the database name in application.properties file to the property name “spring.datasource.url”.  
    
   Query: create database uac  
