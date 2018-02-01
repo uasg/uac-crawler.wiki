@@ -1,4 +1,4 @@
-The UASG (Universal Acceptance Steering Group) has, through ICANN, registered a variety of domain names to use for testing.   The UASG will use these names to develop testing environments:  
+The UASG (Universal Acceptance Steering Group) has registered a variety of domain names to use for testing.   The UASG will use these names to develop testing environments:  
   
 The names will include:  
 
