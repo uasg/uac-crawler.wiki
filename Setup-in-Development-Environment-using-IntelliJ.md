@@ -1,5 +1,5 @@
 * Open IntelliJ IDE. Click on VCS -> Checkout from Version Control -> GitHub
-* Enter the Git Repository URL as “https://github.com/icann/uac-crawler.git” and click on “Test” to check connection to this repository using your GitHub account credentials
+* Enter the Git Repository URL as “https://github.com/uasg/uac-crawler.git” and click on “Test” to check connection to this repository using your GitHub account credentials
 * Browse the Parent Directory and enter Directory Name for the project
 * Now, click on “Clone” and checkout process will begin
 * Click “Yes” when prompted to open the IntelliJ project
